@@ -17,10 +17,21 @@
         img{
             width: calc((100% - (30px * 3)) / 4 );
         }
+        @media (max-width:425px){
+            div{
+                display: grid;
+                grid-template-columns: 1fr;
+                
+            }
+            img{
+                width: 100%;
+            }
+
+        }
     </style>
 </head>
 <body>
-    <div onclick="">
+    <div >
         <img src="/first/pictur/Screenshot 2026-09-27 224649.png" alt="">
         <img src="/first/pictur/Screenshot 2026-10-16 001810.png" alt="">
         <img src="/first/pictur/Screenshot 2026-09-27 230525.png" alt="">
