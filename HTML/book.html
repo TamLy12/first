@@ -3,11 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Video</title>
+    <style>
+         video {
+      width: 100vw;          /* full width of the window */
+      height: 100vh;         /* full height of the window */
+      object-fit: contain;   /* show the whole video, no cropping */
+    }
+    @media (max-width:425px){
+            video{
+                height: 100%;
+                width: 100%;
+            }
+            
+        }
+    </style>
 </head>
 <body>
     <main>
-        <p>hello</p>
+        <video src="../pictur/video_cleaned.mp4" controls autoplay></video>
     </main>
 </body>
 </html>
