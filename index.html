@@ -1,144 +1,191 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
     <style>
-        header{
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 80px;
-            z-index: 10;   
-        }
-        main{
-            padding-top: 80px;
-            padding-bottom: 50px;
-
-        }
-       .logo {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 10px;
-            background-color:bisque;
-        }
-        button {
+        .card {
             background-color: blue;
-            color: white;
-            border-radius: 20px;
-            display: flex;
-            justify-content: center;
-            
+            margin: 10px;
         }
-        a{
-            text-decoration: none;
-            color: white;
-            
-        }
-        
-
-        .logo img {
-            width: 50px;
-            height: 50px;
-        }
-       
-       
-        section div {
-            display: flex;
-            flex-direction: column;
-            width: 400px;
-            padding: 10px;
-            background-color: white;
-            
-        }
-
-        section div img {
-            
-            height: 500px;
-            
-        }
-        section{
-            flex-wrap: wrap;
-            display: flex;
-            
-            justify-content: space-between;
-            padding: 20px;
-            height: 100%;
-            background-color: white;
-            
-            
-        }
-        
-
-       
-        footer{
-            position: fixed;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            height: 50px;
-            display: flex;
-            text-align: center;
-            justify-content: center;
-            background-color: bisque;
-            
-        }
-
-        
     </style>
-</head>
-<body>
-    <header>
-        <div class="logo">
-            <img src="https://static.vecteezy.com/system/resources/previews/055/210/893/large_2x/facebook-logo-facebook-logo-circle-facebook-logo-circular-facebook-logo-free-download-free-png.png" alt="Logo">
-            <h2>Welcome to my profile ACC</h2>
-            <button>
-                <a href="../pictur/Muslim graduation.gif" target="_blank">View Profile</a>
-            </button>
-        </div>
-    </header>
+  </head>
+  <body>
+    <header class="p-3 text-bg-dark bg-info p-3">
+                <div class="container">
+                    <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start">
+                        <a href="/" class="d-flex align-items-center mb-2 mb-lg-0 text-white text-decoration-none">
+                            <svg class="bi me-2" width="40" height="32" role="img" aria-label="Bootstrap">
+                                <use xlink:href="#bootstrap"></use>
+                            </svg>
+                        </a>
+                        <ul class="nav col-12 col-lg-auto me-lg-auto mb-2 justify-content-center mb-md-0">
+                            <li>
+                                <a href="#" class="nav-link px-2 text-secondary">Home</a>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link px-2 text-white">Features</a>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link px-2 text-white">Pricing</a>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link px-2 text-white">FAQs</a>
+                            </li>
+                            <li>
+                                <a href="#" class="nav-link px-2 text-white">About</a>
+                            </li>
+                        </ul>
+                        <form class="col-12 col-lg-auto mb-3 mb-lg-0 me-lg-3" role="search">
+                            <input type="search" class="form-control form-control-dark text-bg-dark" placeholder="Search..." aria-label="Search">
+                        </form>
+                        <div class="text-end">
+                            <button type="button" class="btn btn-outline-light me-2">Login</button>
+                            <button type="button" class="btn btn-warning">Sign-up</button>
+                        </div>
+                    </div>
+                </div>
+            </header>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+
     <main>
         <section>
-            <div >
-             <img src="/pictur/pic1.jpg" alt="page"> 
-             <button class="s" >
-                <a href="#">view pictures</a>
-             </button>  
 
-            </div>
-             <div>
-             <img src="https://static.vecteezy.com/system/resources/thumbnails/071/015/621/small/a-vertical-picture-of-a-single-feather-falling-from-the-sky-free-photo.jpeg" alt="page"> 
-             <button class="s" >
-                <a href="#">view pictures</a>
-             </button>  
-
-            </div>
-            <div >
-             <img src="https://media.istockphoto.com/id/500593190/photo/composition-finger-frame-mans-hands-capture-the-sunset.jpg?s=612x612&w=0&k=20&c=S7cuvvC_hlu39Fj5jon6__3DD0j265aAsqvYX4C0lEM=" alt="page"> 
-             <button class="s" >
-                <a href="#">view pictures</a>
-             </button>  
-             
-            </div>
-            <div >
-             <img src="https://media.istockphoto.com/id/500593190/photo/composition-finger-frame-mans-hands-capture-the-sunset.jpg?s=612x612&w=0&k=20&c=S7cuvvC_hlu39Fj5jon6__3DD0j265aAsqvYX4C0lEM=" alt="page"> 
-             <button class="s" >
-                <a href="#">view pictures</a>
-             </button>  
-             <button>
-                <a href="https://www.facebook.com/share/1FhHrXUTBY/" target="_blank">facebook</a>
-             </button>
-            </div>
-
+             <div class="row align-items-center g-lg-5 py-5">
+                    <div class="col-lg-7 text-center text-lg-start">
+                        <h1 class="display-4 fw-bold lh-1 text-body-emphasis mb-3">Vertically centered hero sign-up form</h1>
+                        <p class="col-lg-10 fs-4">Below is an example form built entirely with Bootstrap’s form controls. Each required form group has a validation state that can be triggered by attempting to submit the form without completing it.</p>
+                    </div>
+                    <div class="col-md-10 mx-auto col-lg-5">
+                        <form class="p-4 p-md-5 border rounded-3 bg-body-tertiary">
+                            <div class="form-floating mb-3">
+                                <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com">
+                                <label for="floatingInput">Email address</label>
+                            </div>
+                            <div class="form-floating mb-3">
+                                <input type="password" class="form-control" id="floatingPassword" placeholder="Password">
+                                <label for="floatingPassword">Password</label>
+                            </div>
+                            <div class="form-check mb-3">
+                                <input class="form-check-input" type="checkbox" id="checkDefault" value="remember-me">
+                                <label class="form-check-label" for="checkDefault">Remember me</label>
+                            </div>
+                            <button class="w-100 btn btn-lg btn-primary" type="submit">Sign up</button>
+                            <hr class="my-4">
+                            <small class="text-body-secondary">By clicking Sign up, you agree to the terms of use.</small>
+                        </form>
+                    </div>
+                </div>
         </section>
 
+        <section>
+            <div class="row">
+                <div class="card col-12 col-sm-6 col-md" style="width: 18rem;">
+                    <img src="https://cdn.pixabay.com/photo/2026/02/18/17/50/studio_lichtfang-swan-10131341_640.jpg" class="card-img-top" alt="...">
+                     <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                     </div>
+               </div>
+                <div class="card col-12 col-sm-6 col-md-4 col-lg-3" >
+                    <img src="https://cdn.pixabay.com/photo/2026/02/18/17/50/studio_lichtfang-swan-10131341_640.jpg" class="card-img-top" alt="...">
+                     <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                     </div>
+               </div>
+               <div class="card col-12 col-sm-6 col-md-4 col-lg-3" >
+                    <img src="https://cdn.pixabay.com/photo/2026/02/18/17/50/studio_lichtfang-swan-10131341_640.jpg" class="card-img-top" alt="...">
+                     <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                        <br>
+                        <button style="width: 100%;">
+                            <a href="../HTML/index.html">view</a>
+                        </button >
+                     </div>
+               </div>
+               <div class="card col-12 col-sm-6 col-md-4 col-lg-3" >
+                    <img src="https://cdn.pixabay.com/photo/2026/02/18/17/50/studio_lichtfang-swan-10131341_640.jpg" class="card-img-top" alt="...">
+                     <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                     </div>
+               </div>
+               <div class="card col-12 col-sm-6 col-md-4 col-lg-3" >
+                    <img src="https://cdn.pixabay.com/photo/2026/02/18/17/50/studio_lichtfang-swan-10131341_640.jpg" class="card-img-top" alt="...">
+                     <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                     </div>
+               </div>
+               <div class="card col-12 col-sm-6 col-md-4 col-lg-3" >
+                    <img src="https://cdn.pixabay.com/photo/2026/02/18/17/50/studio_lichtfang-swan-10131341_640.jpg" class="card-img-top" alt="...">
+                     <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                     </div>
+               </div>
+               <div class="card col-12 col-sm-6 col-md-4 col-lg-3" >
+                    <img src="https://cdn.pixabay.com/photo/2026/02/18/17/50/studio_lichtfang-swan-10131341_640.jpg" class="card-img-top" alt="...">
+                     <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                     </div>
+               </div>
+               <div class="card col-12 col-sm-6 col-md-4 col-lg-3" >
+                    <img src="https://cdn.pixabay.com/photo/2026/02/18/17/50/studio_lichtfang-swan-10131341_640.jpg" class="card-img-top" alt="...">
+                     <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                     </div>
+               </div>
+               <div class="card col-12 col-sm-6 col-md-4 col-lg-3" >
+                    <img src="https://cdn.pixabay.com/photo/2026/02/18/17/50/studio_lichtfang-swan-10131341_640.jpg" class="card-img-top" alt="...">
+                     <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                     </div>
+               </div>
+               <div class="card col-12 col-sm-6 col-md-4 col-lg-3" >
+                    <img src="https://cdn.pixabay.com/photo/2026/02/18/17/50/studio_lichtfang-swan-10131341_640.jpg" class="card-img-top" alt="...">
+                     <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                     </div>
+               </div>
+               <div class="card col-12 col-sm-6 col-md-4 col-lg-3" >
+                    <img src="https://cdn.pixabay.com/photo/2026/02/18/17/50/studio_lichtfang-swan-10131341_640.jpg" class="card-img-top" alt="...">
+                     <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                     </div>
+               </div>
+               <div class="card col-12 col-sm-6 col-md-4 col-lg-3" >
+                    <img src="https://cdn.pixabay.com/photo/2026/02/18/17/50/studio_lichtfang-swan-10131341_640.jpg" class="card-img-top" alt="...">
+                     <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                     </div>
+               </div>
+            </div>
+        </section>
     </main>
-    <footer>
-        <p>Thank you for visited our website</p>
-    </footer>
-    
-</body>
+  </body>
 </html>
